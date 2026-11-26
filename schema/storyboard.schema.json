@@ -1,0 +1,9 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object","required":["schema_version","title","language","fps","style","shots","music","end_card_seconds","end_card_text"],
+  "properties":{
+    "schema_version":{"const":"1.0"},"title":{"type":"string","minLength":1},"language":{"type":"string","minLength":1},"subtitle_language":{"type":"string"},"fps":{"type":"integer","minimum":12,"maximum":60},"style":{"type":"string","minLength":1},"end_card_seconds":{"type":"number","minimum":2,"maximum":10},"end_card_text":{"type":"string","minLength":1},
+    "music":{"type":"object","required":["prompt","seed","asset"],"properties":{"prompt":{"type":"string"},"seed":{"type":"integer"},"asset":{"type":"string"}},"additionalProperties":false},
+    "shots":{"type":"array","minItems":8,"maxItems":12,"items":{"type":"object","required":["id","duration","reason","image_prompt","motion_prompt","seed","narration","subtitle"],"properties":{"id":{"type":"string","pattern":"^[a-zA-Z0-9_-]+$"},"duration":{"type":"number","minimum":3,"maximum":15},"reason":{"type":"string","minLength":1},"image_prompt":{"type":"string","minLength":1},"motion_prompt":{"type":"string","minLength":1},"seed":{"type":"integer"},"narration":{"type":"string"},"subtitle":{"type":"string"}},"additionalProperties":false}}
+  },"additionalProperties":false
+}

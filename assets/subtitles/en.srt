@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:08,000
+My name is Bereket Zewde. After graduating in software engineering,
+I had to decide what came next in my career.
+
+2
+00:00:08,000 --> 00:00:16,000
+My family and friends encouraged me to take the bank job;
+it paid better than the other options.
+
+3
+00:00:16,000 --> 00:00:24,000
+I worked for one year as a customer service officer at Coop Bank.
+
+4
+00:00:24,000 --> 00:00:32,000
+By the end of that year, I felt as if my life had lost its purpose.
+
+5
+00:00:32,000 --> 00:00:40,000
+After one year, I left the bank and began working as a freelance
+software developer.
+
+6
+00:00:40,000 --> 00:00:48,000
+Starting freelance work wasn’t easy. There were difficult days,
+but I kept learning and trying.
+
+7
+00:00:48,000 --> 00:00:56,000
+Now I’m putting my knowledge to work in a field I care about.
+
+8
+00:00:56,000 --> 00:01:04,000
+The journey is still unfolding. But now I’m learning and working
+on a path that feels meaningful to me.
+
+9
+00:01:04,000 --> 00:01:08,000
+Made with AI

@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+outputs/*
+!outputs/.gitkeep
+!outputs/Bereket Zewde - My Choice/
+outputs/Bereket Zewde - My Choice/*
+!outputs/Bereket Zewde - My Choice/Bereket Zewde - My Choice.mp4
+!outputs/Bereket-Zewde-Amharic-Captions.srt
+assets/*
+!assets/.gitkeep
+!assets/keyframes/
+!assets/music/
+!assets/subtitles/
+assets/keyframes/*
+!assets/keyframes/*.svg
+assets/music/*
+!assets/music/score.wav
+assets/subtitles/*
+!assets/subtitles/en.srt
+!assets/subtitles/am.srt
+runs.jsonl
